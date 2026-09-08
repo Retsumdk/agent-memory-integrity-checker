@@ -3,9 +3,28 @@
   "description": "Verifies memory state consistency across session boundaries, detecting corruption, drift, and divergence patterns with integrity scoring and actionable fix recommendations",
   "version": "1.0.0",
   "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "agent",
+    "memory",
+    "integrity",
+    "hash-chain",
+    "drift-detection",
+    "divergence",
+    "ai-agents",
+    "verification"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Retsumdk/agent-memory-integrity-checker.git"
+  },
+  "bin": {
+    "memory-integrity-checker": "./src/index.ts"
+  },
   "scripts": {
     "test": "bun test",
-    "build": "tsc"
+    "build": "tsc",
+    "start": "bun run src/index.ts"
   },
   "dependencies": {
     "commander": "^11.1.0"
